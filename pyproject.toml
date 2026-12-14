@@ -1,7 +1,7 @@
 [project]
 name = "student-project"
 version = "0.1.0"
-description = "Replication of Lindo et al. (2010) - Academic Probation RDD Analysis"
+description = "Replication of Born et al. (2019) - Brexit synthetic control"
 requires-python = ">=3.11"
 
 [tool.ruff]
