@@ -1,0 +1,17 @@
+Data used
+**********
+EVAR:
+------------------------
+- EVAR_data.xls
+- EVAR_news.xls
+
+MISC FIGs:
+------------------------
+- ConfidencePlot_data.xls
+- betdata.xlsx
+- BrexitLeaveGoogleTrends.xlsx
+
+SCM:
+------------------------
+- brexit_data_raw_eo_nov2018.mat
+- June2016Forecasts.xlsx
